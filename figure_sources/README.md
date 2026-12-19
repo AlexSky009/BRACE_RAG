@@ -1,0 +1,3 @@
+# BRACE-RAG figures
+
+Run python render.py with NumPy and Matplotlib. The script exports seven vector PDFs and 600 dpi PNGs. overview.py draws the MuSiQue example and the paired intervals. Figure 1 uses the selected passage indices and lengths of musique_2hop__53433_59035. Figure 2 uses comparisons.json from python compare.py in Supplement S1. Figures 3–7 use data.json. Run python check_inputs.py /path/to/BRACE_RAG to compare these values with the verification files. The default check uses trace.json. In a private decoded run the check can also use provenance.jsonl and predictions. The comparison check requires supplement/compare.py.

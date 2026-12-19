@@ -1,0 +1,48 @@
+{
+  "rank_gap": {
+    "mean": 10.290625,
+    "median": 6.0,
+    "p95": 32.0,
+    "over50": 29,
+    "maximum": 290
+  },
+  "hotpotqa": {
+    "overlap": 2,
+    "shared": 4,
+    "components": 398,
+    "largest": 2,
+    "remaining": 398,
+    "remaining_delta": 7.7701817511158335,
+    "delta": 7.731330842360254,
+    "ci": [
+      3.6454578693365454,
+      11.829063854716216
+    ]
+  },
+  "2wikimultihopqa": {
+    "overlap": 5,
+    "shared": 16,
+    "components": 392,
+    "largest": 2,
+    "remaining": 395,
+    "remaining_delta": 9.451302565226618,
+    "delta": 9.333161283161285,
+    "ci": [
+      4.624824008934388,
+      14.062193426633497
+    ]
+  },
+  "musique": {
+    "overlap": 121,
+    "shared": 254,
+    "components": 221,
+    "largest": 8,
+    "remaining": 279,
+    "remaining_delta": 8.753140527334075,
+    "delta": 7.980658230658231,
+    "ci": [
+      2.873876631684897,
+      13.02165254086647
+    ]
+  }
+}

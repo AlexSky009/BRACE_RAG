@@ -1,0 +1,4 @@
+llmlingua==0.2.2
+tiktoken==0.14.0
+nltk==3.10.4
+accelerate==1.16.0

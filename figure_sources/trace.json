@@ -1,0 +1,16 @@
+{
+  "support": [
+    4,
+    10
+  ],
+  "retained": [
+    2,
+    4,
+    6,
+    9
+  ],
+  "budget": 443,
+  "units": 8,
+  "full_tokens": 2143,
+  "rendered_tokens": 444
+}
